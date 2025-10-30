@@ -1,0 +1,206 @@
+/* RecipePopup.css - Professional styling for Recipe Popup component */
+
+/* Overlay background */
+.recipe-popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+/* Main popup container */
+.recipe-popup-content {
+  position: relative;
+  background-color: #ffffff;
+  width: 90%;
+  max-width: 700px;
+  max-height: 85vh;
+  border-radius: 8px;
+  padding: 2rem;
+  overflow-y: auto;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+  border-top: 5px solid #01619e;
+}
+
+/* Close button */
+.recipe-popup-close-btn {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background-color: #01619e;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 30px;
+  height: 30px;
+  font-size: 14px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.3s;
+}
+
+.recipe-popup-close-btn:hover {
+  background-color: #004b7a;
+}
+
+/* Recipe image */
+.recipe-popup-img {
+  width: 100%;
+  max-height: 300px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 1.5rem;
+  border: 2px solid #ffbd28;
+}
+
+/* Headings */
+.recipe-popup-content h2 {
+  color: #01619e;
+  margin-bottom: 1rem;
+  font-size: 1.8rem;
+  border-bottom: 2px solid #ffbd28;
+  padding-bottom: 0.5rem;
+}
+
+.recipe-popup-content h3 {
+  color: #736f26;
+  margin: 1.5rem 0 1rem;
+  font-size: 1.4rem;
+}
+
+/* Recipe details */
+.recipe-popup-content p {
+  margin-bottom: 0.8rem;
+  line-height: 1.5;
+  color: #333;
+}
+
+.recipe-popup-content p strong {
+  color: #01619e;
+}
+
+/* Comments section */
+.recipe-comments-section {
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #e0e0e0;
+}
+
+/* Individual comments */
+.recipe-comment {
+  background-color: #f8f8f8;
+  padding: 1rem;
+  border-left: 3px solid #ffbd28;
+  margin-bottom: 1rem;
+  border-radius: 0 4px 4px 0;
+}
+
+.recipe-comment strong {
+  color: #01619e;
+}
+
+/* View more button */
+.view-more-comments-btn {
+  background-color: transparent;
+  color: #01619e;
+  border: 1px solid #01619e;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+  margin: 0.5rem 0 1.5rem;
+  transition: all 0.3s;
+  font-weight: 500;
+}
+
+.view-more-comments-btn:hover {
+  background-color: #01619e;
+  color: white;
+}
+
+/* Post comment section */
+.post-comment-section {
+  margin-top: 1.5rem;
+}
+
+/* Comment text area */
+.comment-textarea {
+  width: 100%;
+  padding: 0.8rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  resize: vertical;
+  min-height: 80px;
+  font-family: inherit;
+  margin-bottom: 1rem;
+  transition: border-color 0.3s;
+}
+
+.comment-textarea:focus {
+  border-color: #01619e;
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(1, 97, 158, 0.2);
+}
+
+/* Post button */
+.post-comment-btn {
+  background-color: #ff8901;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  padding: 0.75rem 1.5rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.post-comment-btn:hover {
+  background-color: #e67a00;
+}
+
+.post-comment-btn:disabled {
+  background-color: #cccccc;
+  cursor: not-allowed;
+}
+
+/* Scrollbar styling */
+.recipe-popup-content::-webkit-scrollbar {
+  width: 8px;
+}
+
+.recipe-popup-content::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 4px;
+}
+
+.recipe-popup-content::-webkit-scrollbar-thumb {
+  background: #01619e;
+  border-radius: 4px;
+}
+
+.recipe-popup-content::-webkit-scrollbar-thumb:hover {
+  background: #004b7a;
+}
+
+/* Media queries for responsive design */
+@media (max-width: 768px) {
+  .recipe-popup-content {
+    padding: 1.5rem;
+    width: 95%;
+  }
+  
+  .recipe-popup-content h2 {
+    font-size: 1.5rem;
+  }
+  
+  .post-comment-btn {
+    width: 100%;
+  }
+}
